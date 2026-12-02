@@ -1,0 +1,59 @@
+*{
+    font-family: sans-serif;
+}
+.header {
+    max-width: 1300px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    align-items: center;
+    border-bottom: 2px solid rgb(241, 241, 241);
+}
+
+.div1 {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.section1 {
+    max-width: 1300px;
+    margin: auto;
+    display: flex;
+    justify-content: space-around;
+    font-size: 20px;
+}
+
+.div3 {
+    display: flex;
+    gap: 20px;
+}
+
+.div2 {
+    display: flex;
+    align-items: start;
+    gap: 15px;
+}
+
+.icon {
+    border: 3px solid #E1DEFC;
+    border-radius: 12px;
+    padding: 12px;
+    height: 20;
+    color: #5B45FF;
+}
+
+.section2 {
+    padding: 30px;
+    background-color: #F5F4FF;
+    
+}
+.glav{
+    display: flex;
+    justify-content: space-between;
+
+}
+.div3{
+    flex-direction: column;
+}
