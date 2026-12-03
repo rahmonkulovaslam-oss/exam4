@@ -1,6 +1,7 @@
-*{
+* {
     font-family: sans-serif;
 }
+
 .header {
     max-width: 1300px;
     margin: auto;
@@ -47,19 +48,22 @@
 .section2 {
     padding: 30px;
     background-color: #F5F4FF;
-    
+
 }
-.glav{
+
+.glav {
     display: flex;
     justify-content: space-between;
     max-width: 1300px;
     margin: auto;
 
 }
-.div4{
+
+.div4 {
     flex-direction: column;
 }
-.dom{
+
+.dom {
     width: 275px;
     height: 70px;
     background-color: #FFFFFF;
@@ -68,7 +72,8 @@
     justify-content: space-around;
     border-radius: 15px;
 }
-.dom3{
+
+.dom3 {
     max-width: 1300px;
     margin: auto;
     display: flex;
@@ -76,7 +81,8 @@
     margin-top: 50px;
 
 }
-.met{
+
+.met {
     width: 250px;
     height: 185px;
     border-radius: 15px;
@@ -85,95 +91,114 @@
     padding: 15px;
 
 }
-.box{
+
+.box {
     display: flex;
     justify-content: space-between;
     align-items: center;
     max-width: 1350px;
     margin: auto;
 }
-.metod{
+
+.metod {
     display: flex;
     gap: 30px;
     margin-top: 50px;
 }
-.mozg{
+
+.mozg {
     text-align: center;
     width: 28%;
 }
-.baby{
+
+.baby {
     display: flex;
     justify-content: space-between;
     max-width: 1300px;
     margin: auto;
     margin-top: 100px;
 }
-.baby1{
-   
+
+.baby1 {
+
     display: flex;
     justify-content: space-between;
     max-width: 1300px;
     margin: auto;
+    padding-top: 80px;
 }
-.ghit{
+
+.ghit {
     display: flex;
     gap: 20px;
 
 }
-.ghit2{
+
+.ghit2 {
     display: flex;
     align-items: start;
     justify-content: space-around;
 }
-body{
-    overflow-x:hidden;
-    
+
+body {
+    overflow-x: hidden;
+
 
 }
-.ped33{
+
+.ped33 {
     display: flex;
     justify-content: space-between;
     max-width: 1300px;
     margin: auto;
-    
-    
+    padding-top: 80px;
+
+
 }
-.nol{
-    margin-top: 100px;
+
+.nol {
+    margin-top: 120px;
 }
-.section4{
-    background-color:   #7967FF;
+
+.section4 {
+    background-color: #7967FF;
     height: 630px;
-    display: flex;justify-content: space-around;
+    display: flex;
+    justify-content: space-around;
     align-items: center;
     color: white;
 }
-.button{
+
+.button {
     display: flex;
     justify-content: space-between;
 }
-.button1{
+
+.button1 {
     display: flex;
     align-items: center;
     gap: 10px;
     color: white;
 }
-.max{
+
+.max {
     max-width: 1300px;
     margin: auto;
     display: flex;
     justify-content: space-between;
     padding: 30px;
 }
-.section6{
-    
+
+.section6 {
+
     padding: 20px;
     background-color: #F5F4FF;
-    height: 2500px;
+    height: 2800px;
     padding-top: 50px;
-    
+
 }
-.shift{
+
+.shift {
     width: 275px;
     height: 320px;
     border-radius: 20px;
@@ -181,93 +206,108 @@ body{
     text-align: start;
     padding: 20px;
 }
-.puzl{
+
+.puzl {
     display: flex;
     justify-content: space-between;
     max-width: 1300px;
     margin: auto;
     margin-top: 50px;
 }
-.aa1{
+
+.aa1 {
     text-align: center;
-    
+
     max-width: 1300px;
     margin: auto;
     margin-top: 30px;
 }
-.raskroy{
+
+.raskroy {
     width: 1150px;
     height: 630px;
     border-radius: 15px;
-    border-bottom-right-radius:170px;
+    border-bottom-right-radius: 170px;
     max-width: 1300px;
     margin: auto;
     background-color: #EAE7FF;
     display: flex;
     justify-content: space-around;
     padding: 20px;
+    margin-top: 130px;
 }
-.gib{
+
+.gib {
     width: 570px;
     padding: 30px;
     height: 210px;
     border-radius: 15px;
     background-color: white;
-        text-align: start;
+    text-align: start;
 
 
 }
-.gib1{
+
+.gib1 {
     display: flex;
     gap: 20px;
     align-items: center;
     padding-top: 15px;
-    
+
 
 }
-.gib2{
+
+.gib2 {
     display: flex;
     gap: 20px;
     align-items: center;
     padding-top: -10px;
 
-    
+
 
 }
-.ob{
+
+.ob {
     display: flex;
     justify-content: space-between;
     max-width: 1300px;
     margin: auto;
+    margin-top: 100px;
 }
-.ob2{
+
+.ob2 {
     display: flex;
     justify-content: space-between;
     max-width: 1300px;
     margin: auto;
     margin-top: 30px;
 }
-.section8{
-    background-color:   #EF6A62;
+
+.section8 {
+    background-color: #EF6A62;
     height: 630px;
-    display: flex;justify-content: space-around;
+    display: flex;
+    justify-content: space-around;
     align-items: center;
     color: white;
-    
+
 }
-.max2{
+
+.max2 {
     max-width: 1300px;
     margin: auto;
     display: flex;
     justify-content: space-between;
     padding: 30px;
 }
-.section9{
+
+.section9 {
     height: 120px;
     background-color: #6D698C;
 
 }
-.oxir{
+
+.oxir {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -275,20 +315,440 @@ body{
     margin: auto;
     padding-top: 40px;
 }
+
 .div3 {
     display: flex;
     align-items: start;
     gap: 15px;
 }
-.oxir1{
+
+.oxir1 {
     display: flex;
     gap: 30px;
     color: #ABA8C5;
 }
-.icon1{
+
+.icon1 {
     border: 1px solid #E1DEFC;
     border-radius: 12px;
     padding: 12px;
     height: 20;
     color: white;
+}
+
+
+.Bott {
+    display: none;
+}
+
+.dew {
+    display: none;
+}
+
+@media (max-width: 550px) {
+    .div2 {
+        display: none;
+    }
+
+    .pot {
+        display: none;
+    }
+
+
+    .div3 {
+        display: none;
+
+
+    }
+
+    .dew {
+        display: block;
+        display: flex;
+        gap: 10px;
+    }
+
+    .header {
+        padding: 10px;
+    }
+
+    .section1 {
+        display: none;
+    }
+
+    .glav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .bott {
+        border-top-right-radius: 45px;
+        border-bottom-right-radius: 15px;
+    }
+
+    .bott2 {
+        width: 533px;
+        padding-top: 50px;
+
+
+    }
+
+    .dom3 {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+        justify-content: center;
+        margin-left: 50px;
+    }
+
+    .div4 {
+        width: 80%;
+    }
+
+    .box {
+        flex-direction: column;
+    }
+
+    .metod {
+        flex-direction: column;
+    }
+
+    .baby {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+    }
+
+    .baby1 {
+        flex-direction: column;
+        align-items: center;
+        width: 80%;
+    }
+
+    .ped33 {
+        flex-direction: column;
+    }
+
+    .ghit2 {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .gat {
+        font-size: 20px;
+        width: 200px;
+    }
+
+    .max {
+        flex-direction: column;
+    }
+
+    section br {
+        display: none;
+    }
+
+    section p {
+        font-size: 15px !important;
+    }
+
+    section h1 {
+        font-size: 22px !important;
+        width: auto !important;
+    }
+
+    img {
+        max-width: 100%;
+    }
+
+
+    .div1 p {
+        width: auto !important;
+        font-size: 12px;
+    }
+
+
+    .section2 {
+        padding: 15px;
+    }
+
+    .div4 {
+        width: 100%;
+    }
+
+    .glav h1 {
+        font-size: 26px !important;
+    }
+
+    .glav img {
+        width: 100%;
+    }
+
+    .div4 button {
+        display: block;
+        width: 100% !important;
+        margin: 0 0 12px 0 !important;
+        padding: 0 20px !important;
+    }
+
+    .section2>h1 {
+        margin-top: 50px !important;
+    }
+
+    .dom3 {
+        margin-left: 0;
+    }
+
+    .dom {
+        width: 100%;
+    }
+
+
+    .box img {
+        width: 100%;
+    }
+
+    .met {
+        width: auto;
+        height: auto;
+    }
+
+    .metod {
+        margin-top: 20px;
+        gap: 15px;
+    }
+
+
+    .baby,
+    .baby1 {
+        flex-direction: row;
+        flex-wrap: wrap;
+        width: 100%;
+        margin-top: 20px;
+        padding-top: 0;
+    }
+
+    .mozg {
+        width: 50%;
+        margin-bottom: 20px;
+    }
+
+    .mozg img {
+        height: 110px;
+    }
+
+    .mozg p {
+        font-size: 13px !important;
+    }
+
+
+    .nol {
+        margin-top: 0;
+        text-align: center;
+    }
+
+    .ghit {
+        margin-left: 0 !important;
+    }
+
+    .ghit img {
+        margin-top: 0 !important;
+        height: auto !important;
+    }
+
+    .ghit i {
+        margin-top: 0 !important;
+    }
+
+    .ghit p {
+        text-align: left;
+        font-size: 14px !important;
+    }
+
+    .ped33>div>img {
+        width: 100%;
+    }
+
+    .gat {
+        width: auto !important;
+    }
+
+
+    .section4,
+    .section8 {
+        height: auto;
+        padding: 35px 0;
+    }
+
+    .max,
+    .max2 {
+        flex-direction: column;
+        padding: 0 20px;
+    }
+
+    .max img,
+    .max2 img {
+        display: none;
+    }
+
+    .max h1,
+    .max2 h1,
+    .max p,
+    .max2 p {
+        text-align: center;
+    }
+
+    .button {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .button+.button {
+        flex-direction: column-reverse;
+    }
+
+    .button button {
+        width: 100% !important;
+        height: 52px !important;
+        padding: 0 20px !important;
+        background-color: white;
+    }
+
+    .zelyoniy {
+        background-color: #2DBC7C !important;
+    }
+
+    .jyoltiy {
+        background-color: #FFCF3C !important;
+        color: black !important;
+    }
+
+    .button p {
+        font-size: 13px !important;
+        text-align: left;
+    }
+
+    .button1 p {
+        font-size: 12px !important;
+        color: #ddd;
+    }
+
+
+    .section6 {
+        height: auto;
+        padding: 35px 20px;
+    }
+
+    .section6>p {
+        padding-top: 15px !important;
+        color: #6D698C !important;
+        font-size: 14px !important;
+    }
+
+    .puzl {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .shift {
+        width: 100%;
+        height: auto;
+        text-align: center;
+        padding: 25px 20px;
+        box-sizing: border-box;
+    }
+
+    .shift img {
+        padding: 0 !important;
+    }
+
+    .shift p {
+        font-size: 13px !important;
+        padding: 20px 0 0 !important;
+    }
+
+    .aa1 button {
+        width: 100% !important;
+    }
+
+
+    .raskroy {
+        width: auto;
+        height: auto;
+        flex-direction: column;
+        padding: 30px 20px;
+        margin: 40px -20px 0;
+        border-radius: 0;
+    }
+
+    .raskroy img {
+        display: none;
+    }
+
+    .raskroy p {
+        font-size: 14px !important;
+    }
+
+
+    .ob,
+    .ob2 {
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 15px;
+    }
+
+    .gib {
+        width: 100%;
+        height: auto;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+    .gib1,
+    .gib2 {
+        padding-top: 0;
+    }
+
+    .gib img {
+        width: 40px;
+    }
+
+    .gib h2 {
+        font-size: 15px;
+    }
+
+    .gib p {
+        font-size: 13px !important;
+    }
+
+
+    .section9 {
+        height: auto;
+        padding-bottom: 25px;
+    }
+
+    .oxir {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .oxir1 {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .oxir .div3 {
+        display: flex;
+        justify-content: center;
+        gap: 6px;
+    }
+
+    .icon1 {
+        width: 40px;
+        height: 40px;
+        padding: 5;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
 }
