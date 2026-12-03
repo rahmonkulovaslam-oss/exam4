@@ -245,3 +245,18 @@ body{
     margin: auto;
     margin-top: 30px;
 }
+.section8{
+    background-color:   #EF6A62;
+    height: 630px;
+    display: flex;justify-content: space-around;
+    align-items: center;
+    color: white;
+    
+}
+.max2{
+    max-width: 1300px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+}
