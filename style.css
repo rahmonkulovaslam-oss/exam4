@@ -169,6 +169,8 @@ body{
     
     padding: 20px;
     background-color: #F5F4FF;
+    height: 2500px;
+    padding-top: 50px;
     
 }
 .shift{
@@ -259,4 +261,34 @@ body{
     display: flex;
     justify-content: space-between;
     padding: 30px;
+}
+.section9{
+    height: 120px;
+    background-color: #6D698C;
+
+}
+.oxir{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1300px;
+    margin: auto;
+    padding-top: 40px;
+}
+.div3 {
+    display: flex;
+    align-items: start;
+    gap: 15px;
+}
+.oxir1{
+    display: flex;
+    gap: 30px;
+    color: #ABA8C5;
+}
+.icon1{
+    border: 1px solid #E1DEFC;
+    border-radius: 12px;
+    padding: 12px;
+    height: 20;
+    color: white;
 }
