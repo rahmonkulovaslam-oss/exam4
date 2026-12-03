@@ -165,3 +165,31 @@ body{
     justify-content: space-between;
     padding: 30px;
 }
+.section6{
+    
+    padding: 20px;
+    background-color: #F5F4FF;
+    
+}
+.shift{
+    width: 275px;
+    height: 320px;
+    border-radius: 20px;
+    background-color: white;
+    text-align: start;
+    padding: 20px;
+}
+.puzl{
+    display: flex;
+    justify-content: space-between;
+    max-width: 1300px;
+    margin: auto;
+    margin-top: 50px;
+}
+.aa1{
+    text-align: center;
+    
+    max-width: 1300px;
+    margin: auto;
+    margin-top: 30px;
+}
