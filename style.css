@@ -205,3 +205,43 @@ body{
     justify-content: space-around;
     padding: 20px;
 }
+.gib{
+    width: 570px;
+    padding: 30px;
+    height: 210px;
+    border-radius: 15px;
+    background-color: white;
+        text-align: start;
+
+
+}
+.gib1{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    padding-top: 15px;
+    
+
+}
+.gib2{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    padding-top: -10px;
+
+    
+
+}
+.ob{
+    display: flex;
+    justify-content: space-between;
+    max-width: 1300px;
+    margin: auto;
+}
+.ob2{
+    display: flex;
+    justify-content: space-between;
+    max-width: 1300px;
+    margin: auto;
+    margin-top: 30px;
+}
